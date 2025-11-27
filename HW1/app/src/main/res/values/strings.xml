@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">HW1</string>
+    <string name="list_header">Post List</string>
+    <string name="details_header">Post Details</string>
+    <string name="first_post">This is the first post.</string>
+    <string name="second_post">This is the second post.</string>
+</resources>

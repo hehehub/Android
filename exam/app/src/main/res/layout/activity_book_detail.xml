@@ -1,0 +1,46 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/bookTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="书名"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/bookAuthor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="作者"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/bookType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="类型"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/bookDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="出版日期"
+        android:textSize="20sp" />
+
+    <ImageView
+        android:id="@+id/bookCover"
+        android:layout_width="215dp"
+        android:layout_height="193dp" />
+
+    <Button
+        android:id="@+id/deleteBookButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="删除图书" />
+</LinearLayout>

@@ -1,0 +1,22 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 选中状态 -->
+    <item android:state_selected="true">
+        <shape xmlns:android="http://schemas.android.com/apk/res/android">
+            <solid android:color="#FFFFFF"/> <!-- 选中状态的背景色改为白色 -->
+            <corners android:radius="25dp"/> <!-- 调整为椭圆 -->
+            <padding
+                android:left="20dp"
+                android:right="20dp"
+                android:top="8dp"
+                android:bottom="8dp"/>
+        </shape>
+    </item>
+
+    <!-- 未选中状态 -->
+    <item>
+        <shape xmlns:android="http://schemas.android.com/apk/res/android">
+            <solid android:color="@android:color/transparent"/> <!-- 默认透明 -->
+            <corners android:radius="25dp"/>
+        </shape>
+    </item>
+</selector>
